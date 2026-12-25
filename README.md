@@ -6,7 +6,6 @@ When should a support system ask a person to choose the queue? This experiment u
 
 A sparse word model gives a useful reference for short messages. Adding character fragments tests whether partial word matches justify a bigger vocabulary. A low margin means two queues scored similarly. The margin is a ranking signal, not a calibrated probability.
 
-The earlier Persian news classifier is in the Git history. This study changes both language and task. Scores across the two versions are not comparable.
 <!-- run -->
 
 ## Run summary
